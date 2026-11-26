@@ -1,0 +1,7 @@
+version: "0.1.0"
+description: "ESP-IDF I2C driver for 9-axis MPU-9250 IMU with thermal compensation."
+license: "Apache-2.0"
+maintainers:
+  - "Gabriel Rincon (Gartur) <gabrin.grtr@gmail.com>"
+dependencies:
+  idf: ">=5.2"

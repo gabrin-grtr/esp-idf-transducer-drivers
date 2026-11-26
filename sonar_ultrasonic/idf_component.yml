@@ -1,0 +1,7 @@
+version: "0.1.0"
+description: "ESP-IDF ultrasonic distance sensor driver with temperature compensation."
+license: "Apache-2.0"
+maintainers:
+  - "Gabriel Rincon (Gartur) <gabrin.grtr@gmail.com>"
+dependencies:
+  idf: ">=5.2"

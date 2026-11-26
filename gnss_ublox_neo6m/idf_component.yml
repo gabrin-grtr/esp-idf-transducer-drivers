@@ -1,0 +1,7 @@
+version: "0.1.0"
+description: "ESP-IDF I2C/DDC driver for u-blox NEO-6M GNSS receivers (UBX and NMEA 0183)."
+license: "Apache-2.0"
+maintainers:
+  - "Gabriel Rincon (Gartur) <gabrin.grtr@gmail.com>"
+dependencies:
+  idf: ">=5.2"

@@ -1,0 +1,7 @@
+version: "0.1.0"
+description: "Generic ESP-IDF H-bridge DC motor driver with normalized effort control."
+license: "Apache-2.0"
+maintainers:
+  - "Gabriel Rincon (Gartur) <gabrin.grtr@gmail.com>"
+dependencies:
+  idf: ">=5.2"

@@ -1,0 +1,7 @@
+version: "0.1.0"
+description: "ESP-IDF RPM driver with PFM and PCNT feedback for Nidec 24H BLDC motors."
+license: "Apache-2.0"
+maintainers:
+  - "Gabriel Rincon (Gartur) <gabrin.grtr@gmail.com>"
+dependencies:
+  idf: ">=5.2"

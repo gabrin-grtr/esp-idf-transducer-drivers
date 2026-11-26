@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  host-unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run host unit tests for all transducer drivers
+        run: |
+          for d in */test/test_host; do
+            echo "=== Testing $d ==="
+            b="build_host_$(basename $(dirname $(dirname "$d")))"
+            cmake -S "$d" -B "$b"
+            cmake --build "$b"
+            ctest --test-dir "$b" --output-on-failure
+          done
